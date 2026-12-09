@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-label="Illustration of a CRM ticket list">
+<rect width="720" height="420" fill="#1b2136"/><rect x="32" y="36" width="656" height="344" rx="21" fill="#101929" stroke="#3b4f6e"/>
+<rect x="47" y="53" width="139" height="310" rx="12" fill="#192641"/><g font-family="system-ui,sans-serif">
+<text x="69" y="91" fill="#a8c6ff" font-size="19" font-weight="800">WORKSPACE</text><rect x="59" y="121" width="113" height="36" rx="8" fill="#304a7b"/><text x="77" y="145" fill="white" font-size="16">Tickets</text>
+<text x="210" y="104" fill="#eef4ff" font-size="32" font-weight="800">Tickets</text>
+<rect x="211" y="123" width="202" height="36" rx="9" fill="#22334e"/><text x="224" y="146" fill="#b3c8e4" font-size="14">Search tickets</text><rect x="534" y="123" width="127" height="36" rx="9" fill="#a6c1ff"/><text x="554" y="146" fill="#13213c" font-size="14" font-weight="700">New ticket</text>
+<g fill="#c9daf3" font-size="16"><text x="225" y="212">Review contact form</text><text x="225" y="259">Update delivery address</text><text x="225" y="307">Confirm account details</text></g>
+<path d="M211 177h450m-450 51h450m-450 48h450m-450 48h450" stroke="#31425d"/>
+<g font-size="14" font-weight="700"><rect x="526" y="190" width="122" height="29" rx="10" fill="#203c45"/><text x="542" y="210" fill="#a4e1d4">Open</text><rect x="526" y="237" width="122" height="29" rx="10" fill="#392e4b"/><text x="542" y="257" fill="#dfc7fe">In progress</text><rect x="526" y="285" width="122" height="29" rx="10" fill="#294153"/><text x="542" y="305" fill="#bddcef">Resolved</text></g>
+</g></svg>

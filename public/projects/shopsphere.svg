@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-label="Illustration of an e-commerce catalog">
+<rect width="720" height="420" fill="#25314a"/><rect x="32" y="36" width="656" height="344" rx="21" fill="#f1f5ff"/>
+<g font-family="system-ui,sans-serif"><text x="54" y="80" fill="#132241" font-size="20" font-weight="800">ShopSphere</text>
+<text x="607" y="80" fill="#243a60" font-size="15" font-weight="650">Cart</text>
+<rect x="54" y="100" width="612" height="79" rx="12" fill="#cbdcff"/><text x="72" y="151" fill="#16294a" font-size="29" font-weight="820">Find your next favorite.</text>
+<g fill="white" stroke="#c4d1eb"><rect x="54" y="194" width="192" height="141" rx="12"/><rect x="264" y="194" width="192" height="141" rx="12"/><rect x="474" y="194" width="192" height="141" rx="12"/></g>
+<path d="M129 245a21 21 0 0 1 42 0v23h-10v-23a11 11 0 0 0-22 0v23h-10z" fill="#5176b6"/><rect x="123" y="250" width="13" height="23" rx="5" fill="#253b66"/><rect x="164" y="250" width="13" height="23" rx="5" fill="#253b66"/>
+<path d="M337 236h46l5 39h-56z" fill="#4b6aa2"/><path d="M348 240v-8a12 12 0 0 1 24 0v8" stroke="#1f375f" stroke-width="4" fill="none"/>
+<path d="M553 242h29l-3 30h-23z" fill="#4f7398"/><path d="M581 248h5a6 6 0 0 1 0 12h-6" fill="none" stroke="#4f7398" stroke-width="4"/>
+<g fill="#22375a" font-size="16" font-weight="750" text-anchor="middle"><text x="150" y="309">Headphones</text><text x="360" y="309">Everyday bag</text><text x="570" y="309">Ceramic mug</text></g></g></svg>
