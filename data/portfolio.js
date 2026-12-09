@@ -46,6 +46,7 @@ export const projects = [
     goal: "Build a straightforward shopping flow from browsing products to reviewing the cart.",
     built: "Created the catalog with category filtering, individual product pages with dynamic routes, and cart controls for adding, removing, and changing item quantities. Buy Now takes shoppers to the cart.",
     challenge: "Used React Context to keep the cart count and totals in sync across the navigation, product pages, and cart.",
+    demo: "https://shopshere-next-js-page-router.vercel.app/",
     source: "https://github.com/Kishormgit/Shopshere-NextJs-App-Router",
   },
 ];
